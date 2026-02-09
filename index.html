@@ -1,0 +1,246 @@
+<div class="post-body post-content">
+<div class="speech-bubble">
+<img alt="A chart showing the Support and Resistance MT5 indicator." border="0" data-original-height="1280" data-original-width="1280" height="100" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiwvmTos0Ah_buAAekXGoUvML1zKxqwxnCNxlx36siFlypFT8OqFfhfgsK25YyE5vpZAj3epSMapWjuIalX8YKyAhHbl0N_H1vKwdcVKOh3fVotYQctVI4LOJVN7hlHx8hncsiJaCDwUxWKBmQPIdcvIPRdKs-yP0byAOYve-Tz9KHRON6WL9a9Ha_apJH/s600-e90-rw/support-resistance-indi.png" style="display: block; float: left; margin-right: 5px;" title="Support &amp; Resistance (MT5 indicator)" width="100"/>
+This <strong>MT5 indicator</strong>’s fundamental concept is to identify rebounds between <strong>support</strong> and <strong>resistance levels</strong>.</div>
+<div style="text-align: center;">
+<h3><a href="#" id="Functions" name="Functions" title="Support &amp; Resistance indicator Functions"><strong>S/R indicator</strong> main functions</a></h3>
+</div>
+<p>The **S/R indicator**’s fundamental concept is to identify rebounds between **support and resistance levels**. The indicator has two input parameters: <strong>Period</strong> and <strong>Bars</strong>. A <strong>support level</strong> is the lowest low in the last period bars if this value is equal to the lowest low of the last Period+Bars. A <strong>resistance level</strong> is the highest high in the last period bars if it is equal to the highest high of the last Period+Bars. If both support and resistance levels exist and a <strong>rebound</strong> occurs (price is between these levels), then the chart will display both support and resistance levels.</p>
+<div class="separator" style="clear: both; text-align: center;">
+<h3><a href="#" id="Settings" name="Settings" title="S/R indicator Settings"><strong>S/R indicator</strong> Settings</a></h3>
+</div>
+<div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkNWkRzVQ1wCRKRiHoI6Xiwnffw7o82aXcBHolrmX4uB-BAyEsucm56vXVO767OMALNp-q7cwfpJtRleVhUyoUwNzuaSeiTAm9jwQyF8Q64xx5sZOq1lHFKZmhIc1Fe9FO9WEQHbvOP1vD3s3j1UF88YoSebOTIvymBeHEi6dqFs01cojJsP7Gs212USSt/s760/support-resistance-settings.png" style="display: block; padding: 1em 0px; text-align: center;"><img alt="S/R indicator settings." border="0" data-original-height="648" data-original-width="760" height="546" loading="lazy" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkNWkRzVQ1wCRKRiHoI6Xiwnffw7o82aXcBHolrmX4uB-BAyEsucm56vXVO767OMALNp-q7cwfpJtRleVhUyoUwNzuaSeiTAm9jwQyF8Q64xx5sZOq1lHFKZmhIc1Fe9FO9WEQHbvOP1vD3s3j1UF88YoSebOTIvymBeHEi6dqFs01cojJsP7Gs212USSt/w640-h546-rw/support-resistance-settings.png" title="Support &amp; Resistance (MT5 indicator)" width="640"/></a></div>
+<div style="background-color: #f8f8f8; border: 1px solid rgb(0, 0, 0); padding: 10px 20px 0px;">
+<h4 style="font-weight: normal;">Download <strong>S/R indicator</strong> free</h4>
+<a href="https://drive.google.com/uc?export=download&amp;id=1efFT3qKLHTnVD05z1evtc48xmnl-wuKE" id="freedownload" name="freedownload" rel="noopener noreferrer nofollow" target="_blank" title="Free download">
+<div style="-ms-flex-align: center; -webkit-align-items: center; -webkit-box-align: center; align-items: center; background-color: #444444; border-radius: 4px; border: 1px solid rgb(255, 255, 255); color: #f0f0f0; display: flex; font-family: Roboto; font-size: 1.2em; justify-content: center; margin: 0px auto; padding: 14px 20px; text-align: center; width: 80%;"><svg height="24" style="margin-right: 10px;" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M13 13v5.585l1.828-1.828 1.415 1.415L12 22.414l-4.243-4.242 1.415-1.415L11 18.585V13h2zM12 2a7.001 7.001 0 0 1 6.954 6.194 5.5 5.5 0 0 1-.953 10.784L18 17a6 6 0 0 0-11.996-.225L6 17v1.978a5.5 5.5 0 0 1-.954-10.784A7 7 0 0 1 12 2z" fill="rgba(240,240,240,1)"></path></svg> Download a free version</div>
+</a>
+<em style="color: #4e4e4e; font-family: Roboto; font-size: 0.8em;"><span style="color:gold; size:1.2em; font-style: normal">⚠</span> fully functional but limited to trading on demo accounts</em>
+</div>
+<span id="theprice">24</span>
+<script>
+//<![CDATA[
+document.addEventListener('DOMContentLoaded', function () {
+    // --- PART 1: Remove links to nonexistent anchors ---
+    const linkshDiv = document.querySelector('.linksh');
+    if (linkshDiv) {
+        const links = linkshDiv.querySelectorAll('a');
+        links.forEach(link => {
+            const href = link.getAttribute('href');
+            if (href && href.startsWith('#')) {
+                const targetId = href.substring(1);
+                const targetElement = document.getElementById(targetId);
+                if (!targetElement) {
+                    link.style.display = 'none';
+                }
+            }
+        });
+    }
+
+    // --- PART 2: Lazy-load YouTube iframe ---
+    const container = document.querySelector('.youtube-lazy');
+    if (!container) return;
+
+    const videoId = container.getAttribute('data-video-id');
+    const si = container.getAttribute('data-si');
+
+    function createIframe(src = null) {
+        if (container.querySelector("iframe")) return;
+
+        const iframe = document.createElement("iframe");
+        iframe.setAttribute("width", "560");
+        iframe.setAttribute("height", "315");
+        iframe.setAttribute("frameborder", "0");
+        iframe.setAttribute("allowfullscreen", "");
+        iframe.setAttribute("loading", "lazy");
+        iframe.setAttribute("title", "YouTube video player");
+        iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+        iframe.setAttribute("name", "youtubeframe");
+        iframe.src = src || `https://www.youtube.com/embed/${videoId}?autoplay=1&si=${encodeURIComponent(si)}`;
+
+        container.innerHTML = "";
+        container.appendChild(iframe);
+    }
+
+    function scrollToIframeCenter() {
+        container.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // On thumbnail click
+    container.addEventListener("click", () => {
+        createIframe();
+        scrollToIframeCenter();
+    });
+
+    // On ▶️ link click
+    document.querySelectorAll('a[target="youtubeframe"]').forEach(link => {
+        link.addEventListener("click", (e) => {
+            const iframeExists = container.querySelector("iframe");
+            if (!iframeExists) {
+                e.preventDefault();
+                createIframe(link.href);
+                setTimeout(() => {
+                    window.open(link.href, "youtubeframe");
+                    scrollToIframeCenter();
+                }, 200);
+            } else {
+                scrollToIframeCenter();
+            }
+        });
+    });
+});
+//]]>
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Support & Resistance indicator MT5",
+  "url": "https://www.robotfx.org/p/support-resistance-indicator-mt5.html",
+  "description": "This MT5 indicator &#8217;s fundamental concept is to identify rebounds between support  and resistance levels .   S/R indicator  main functions   The **S/R indicator**&#8217;s fundamental concept is to identi&#8230;",
+  "operatingSystem": "MetaTrader 4, MetaTrader 5 (Windows, macOS, Linux with Wine/VM)",
+  "applicationCategory": "https://schema.org/FinanceApplication",
+  "applicationSuite": "MetaTrader",
+  
+    
+      "screenshot": {
+        "@type": "ImageObject",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiwvmTos0Ah_buAAekXGoUvML1zKxqwxnCNxlx36siFlypFT8OqFfhfgsK25YyE5vpZAj3epSMapWjuIalX8YKyAhHbl0N_H1vKwdcVKOh3fVotYQctVI4LOJVN7hlHx8hncsiJaCDwUxWKBmQPIdcvIPRdKs-yP0byAOYve-Tz9KHRON6WL9a9Ha_apJH/w1200-h630-p-k-no-nu/support-resistance-indi.png"
+      },
+    
+  
+  "publisher": {
+    "@type": "Organization",
+    "name": "RobotFX Team",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEjqDhYXLdZI2Hzi6vkQ2pnPz20A0rNyP3HTYoia8-RUD3170pCSfv77ACpX05KJt2iIgwDcm6N79AqUxzKoAFgIupT-XgEC9rzlwDH4hBMKDACgfLPjg2UaySbCEQUW9mZnMlHq_n0q4WC8juOoEAtodFyQcP_M0J9fxW3c3UUy6z7L9oYzcOgG-anlGA=s128-e365-rw"
+    }
+  },
+  "datePublished": "2025-07-16T02:14:00-07:00",
+  "dateModified": "2025-07-16T02:14:00-07:00",
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://www.robotfx.org/p/support-resistance-indicator-mt5.html"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "4"
+  },
+  "review": [
+    
+  {
+    "@type": "Review",
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+    },
+    "name": "Anonymous",
+    "reviewBody": "The best S&amp;R indicator I&#39;ve used on MT5. It&#39;s clean, doesn&#39;t repaint, and the alerts are perfect for catching trades.<br><br>",
+    "author": {
+      "@type": "Person",
+      "name": "Anonymous"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "RobotFX"
+    }
+  },
+
+  {
+    "@type": "Review",
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+    },
+    "name": "Florencia Apollodoros",
+    "reviewBody": "Simple to set up and very effective. It&#39;s a great tool for both new and experienced traders who want to save time on chart analysis",
+    "author": {
+      "@type": "Person",
+      "name": "Florencia Apollodoros"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "RobotFX"
+    }
+  },
+
+  {
+    "@type": "Review",
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+    },
+    "name": "Veritas",
+    "reviewBody": "The support and resistance lines it plots are spot on. It&#39;s a must-have for anyone trading price action on MT5.",
+    "author": {
+      "@type": "Person",
+      "name": "Veritas"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "RobotFX"
+    }
+  },
+
+  {
+    "@type": "Review",
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+    },
+    "name": "Anonymous",
+    "reviewBody": "Fantastic tool! It&#39;s easy to use, reliable, and has been a great addition to my trading strategy",
+    "author": {
+      "@type": "Person",
+      "name": "Anonymous"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "RobotFX"
+    }
+  }
+
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to use Support & Resistance indicator MT5",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Functions",
+      "text": "Explore the core functions of the Support & Resistance indicator MT5."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Charts",
+      "text": "Check the charts to see Support & Resistance indicator MT5 examples and understand how it works."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Settings",
+      "text": "Adjust the Support & Resistance indicator MT5 settings according to the instructions and your preferences."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Videos",
+      "text": "Watch tutorial videos for a better understanding of how Support & Resistance indicator MT5 works."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Download",
+      "text": "Download the Support & Resistance indicator MT5 and copy it in the MetaTrader folder."
+    }
+  ]
+}
+</script>
+</div>
